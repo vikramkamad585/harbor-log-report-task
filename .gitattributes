@@ -1,0 +1,6 @@
+# Preserve LF line endings for scripts so shell/Python behave in the container.
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+Dockerfile text eol=lf
+*.log text eol=lf
